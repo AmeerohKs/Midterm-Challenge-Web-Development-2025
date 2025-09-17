@@ -1,0 +1,244 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Midterm Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a id="top"></a>
+
+  <!-- NAVIGATION (visible on laptop and up) -->
+  <header class="site-header">
+    <nav class="nav-bar">
+      <!-- SVG logo -->
+      <a class="logo" href="#top" aria-label="Midterm logo">
+        <!-- Simple SVG logo -->
+        <svg width="48" height="48" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="6" y="6" width="52" height="52" rx="8" fill="#0b5" />
+          <circle cx="32" cy="24" r="8" fill="#fff" />
+          <path d="M20 44c6-6 18-6 24 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" />
+        </svg>
+        <span class="logo-text">Midterm</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#top">Top</a></li>
+        <li><a href="#mindset">Introduction</a></li>
+        <li><a href="#palestine">Palestine</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#bottom">Bottom</a></li>
+      </ul>
+    </nav>
+
+    <!-- TAB BAR (visible on tablet) -->
+    <nav class="tab-bar">
+      <a href="#top">Top</a>
+      <a href="#mindset">Introduction</a>
+      <a href="#palestine">Palestine</a>
+      <a href="#contact">Contact</a>
+      <a href="#bottom">Bottom</a>
+    </nav>
+
+    <!-- HAMBURGER (visible on phone) -->
+    <div class="hamburger-wrap">
+      <button class="hamburger" aria-label="Open menu">☰</button>
+      <div class="mobile-menu" aria-hidden="true">
+        <a href="#top">Top</a>
+        <a href="#mindset">Introduction</a>
+        <a href="#palestine">Palestine</a>
+        <a href="#contact">Contact</a>
+        <a href="#bottom">Bottom</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Build your mindset section (half height of laptop screen) -->
+  <main>
+    <section id="mindset" class="mindset">
+      <div class="mindset-inner">
+        <h1>Build Your Mindset</h1>
+        <p>Grow curiosity, practice deliberate learning, and keep building small daily habits. This section is designed to cover approximately half of a laptop screen height.</p>
+        <a class="cta" href="#palestine">Explore Palestine</a>
+      </div>
+    </section>
+
+    <!-- Palestine cards -->
+    <section id="palestine" class="palestine">
+      <h2>Palestine Governorates</h2>
+      <div class="cards">
+        <!-- 15 cards (use your own images by replacing src) -->
+        <article class="card">
+          <img src="images/1.bethlehem.jpg" alt="Bethlehem"/>
+          <h3>Bethlehem</h3>
+          <p>A historic city known for its cultural heritage and religious significance.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/2.Hebron.jpg" alt="Hebron"/>
+          <h3>Hebron</h3>
+          <p>An ancient city with deeply rooted traditions and craft industries.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/3.Jenin.jpg" alt="Jenin"/>
+          <h3>Jenin</h3>
+          <p>Known for its agricultural lands and historic sites.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/4.Jericho.jpg" alt="Jericho"/>
+          <h3>Jericho</h3>
+          <p>One of the oldest inhabited cities in the world with lush oases.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/5.Nablus.jpg" alt="Nablus"/>
+          <h3>Nablus</h3>
+          <p>Famous for its soap-making tradition and vibrant markets.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/6.Qalqilya.jpg" alt="Qalqilya"/>
+          <h3>Qalqilya</h3>
+          <p>Noted for its agricultural areas and community life.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/7.Quds.jpg" alt="Quds (Jerusalem)"/>
+          <h3>Quds (Jerusalem)</h3>
+          <p>A city of major spiritual importance and layered history.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/8.Ramallah.jpg" alt="Ramallah"/>
+          <h3>Ramallah</h3>
+          <p>Administrative and cultural center with modern amenities.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/9.Deir al-Balah.jpg" alt="Deir al-Balah"/>
+          <h3>Deir al-Balah</h3>
+          <p>Coastal region known for its date palms and seaside life.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/10.Gaza.jpg" alt="Gaza"/>
+          <h3>Gaza</h3>
+          <p>A major coastal city with a long trading history.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/11.Khan Yunis.jpg" alt="Khan Yunis"/>
+          <h3>Khan Yunis</h3>
+          <p>Important agricultural and market center in the south.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/12.Rafah.jpg" alt="Rafah"/>
+          <h3>Rafah</h3>
+          <p>Border area with a mix of coastal and inland characteristics.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/13.Tulkarm.jpg" alt="Tulkarm"/>
+          <h3>Tulkarm</h3>
+          <p>A regional center with agricultural surroundings.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/14.Tubas.jpg" alt="Tubas"/>
+          <h3>Tubas</h3>
+          <p>Known for pastoral lands and rural communities.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/15.Salfit.jpg" alt="Salfit"/>
+          <h3>Salfit</h3>
+          <p>Smaller governorate noted for olive groves and hills.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact form -->
+     <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+      <form novalidate>
+        <label>
+          Name
+          <input type="text" name="name" required value="Ameeroh Kasansakul" />
+        </label>
+
+        <label>
+          Subject
+          <input type="text" name="subject" required value="Web Development" />
+        </label>
+        
+        <label>
+          Phone
+          <input type="tel" name="phone" required pattern="^[0-9]+$" title="Use digits only (0-9)." value="0877777556" />
+        </label>
+        <label>
+          Email (must be @ftu.ac.th)
+          <input type="email" name="email" required pattern="^[a-zA-Z0-9._%+-]+@ftu\\.ac\\.th$" title="Please use an email that ends with @ftu.ac.th" value="ug661111000@ftu.ac.th" />
+        </label>
+        
+        <label>
+          Secret word (hidden)
+          <input type="password" name="secret" required pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*\\W).{8,}" title="At least 8 characters, with uppercase, lowercase, number and special character." value="Amiks1234#" />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required>the task is so hard!!!</textarea>
+        </label>
+        
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="bottom" class="site-footer">
+    <p>© <span id="year"></span> Your Name — All rights reserved.</p>
+  </footer>
+
+  <!-- Go to top button -->
+  <button id="goTop" class="go-top" aria-label="Go to top">↑</button>
+
+  <script>
+    // small scripts kept inline so only 2 files exist (index.html + style.css)
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // hamburger toggle
+    const hb = document.querySelector('.hamburger');
+    const menu = document.querySelector('.mobile-menu');
+    hb.addEventListener('click', ()=>{
+      const visible = menu.getAttribute('aria-hidden') === 'false';
+      menu.setAttribute('aria-hidden', String(!visible));
+      menu.classList.toggle('open');
+    });
+
+    // go top button
+    const goTop = document.getElementById('goTop');
+    goTop.addEventListener('click', ()=> window.scrollTo({top:0, behavior:'smooth'}));
+
+    // show/hide goTop based on scroll
+    window.addEventListener('scroll', ()=>{
+      if(window.scrollY > 300) goTop.classList.add('visible');
+      else goTop.classList.remove('visible');
+    });
+
+    // Prevent actual submission for demo (remove in real use)
+    document.querySelector('form').addEventListener('submit', (e)=>{
+      if(!e.target.checkValidity()) return; // let browser show validation
+      e.preventDefault();
+      alert('Form looks valid (demo). Replace this handler to send data to your server.');
+    });
+  </script>
+</body>
+</html>
+
+
