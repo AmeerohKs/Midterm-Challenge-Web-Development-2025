@@ -7,6 +7,7 @@
   <title>Midterm Challenge</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <a id="top"></a>
 
@@ -14,7 +15,7 @@
   <header class="site-header">
     <nav class="nav-bar">
       <!-- SVG logo -->
-      <a class="logo" href="#top" aria-label="Midterm logo">
+      <a class="logo" href="#top" aria-label="Challenge logo">
         <!-- Simple SVG logo -->
         <svg width="48" height="48" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect x="6" y="6" width="52" height="52" rx="8" fill="#0b5" />
@@ -164,49 +165,53 @@
     </section>
 
     <!-- Contact form -->
-     <section id="contact" class="contact">
+    <section id="contact" class="contact">
       <h2>Contact Me</h2>
       <form novalidate>
         <label>
           Name
-          <input type="text" name="name" required value="Ameeroh Kasansakul" />
+          <input type="text" name="name" required />
         </label>
 
         <label>
           Subject
-          <input type="text" name="subject" required value="Web Development" />
+          <input type="text" name="subject" required />
         </label>
-        
+
         <label>
           Phone
-          <input type="tel" name="phone" required pattern="^[0-9]+$" title="Use digits only (0-9)." value="0877777556" />
+          <input type="tel" name="phone" required pattern="^[0-9]+$" title="Use digits only (0-9)." />
         </label>
+
         <label>
           Email (must be @ftu.ac.th)
-          <input type="email" name="email" required pattern="^[a-zA-Z0-9._%+-]+@ftu\\.ac\\.th$" title="Please use an email that ends with @ftu.ac.th" value="ug661111000@ftu.ac.th" />
+          <input type="email" name="email" required pattern="^[a-zA-Z0-9._%+-]+@ftu\.ac\.th$" title="Please use an email that ends with @ftu.ac.th" />
         </label>
-        
+
         <label>
           Secret word (hidden)
-          <input type="password" name="secret" required pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*\\W).{8,}" title="At least 8 characters, with uppercase, lowercase, number and special character." value="Amiks1234#" />
+          <input type="password" name="secret" required pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*\\W).{8,}" title="At least 8 characters, with uppercase, lowercase, number and special character." />
         </label>
+
         <label>
           Message
-          <textarea name="message" rows="4" required>the task is so hard!!!</textarea>
+          <textarea name="message" rows="4" required></textarea>
         </label>
-        
+
         <button type="submit">Send</button>
       </form>
     </section>
   </main>
 
+
   <!-- Footer -->
   <footer id="bottom" class="site-footer">
-    <p>© <span id="year"></span> Your Name — All rights reserved.</p>
+    <p>© <span id="year"></span> Ameeroh Kasansakul — All rights reserved.</p>
   </footer>
 
   <!-- Go to top button -->
   <button id="goTop" class="go-top" aria-label="Go to top">↑</button>
+
 
   <script>
     // small scripts kept inline so only 2 files exist (index.html + style.css)
@@ -240,5 +245,4 @@
   </script>
 </body>
 </html>
-
 
